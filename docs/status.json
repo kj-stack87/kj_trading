@@ -1,6 +1,6 @@
 {
   "mode": "github-actions-paper",
-  "publishedAt": "2026-12-20T08:07:55.793Z",
+  "publishedAt": "2026-12-20T14:26:35.276Z",
   "round": {
     "no": 1,
     "startedAt": "2026-04-20T13:09:59.819Z",
@@ -25,73 +25,73 @@
   "quotes": [
     {
       "symbol": "233160",
-      "price": 191.58,
-      "timestamp": "2026-12-20T08:07:55.793Z"
+      "price": 191.07,
+      "timestamp": "2026-12-20T14:26:35.275Z"
     },
     {
       "symbol": "233740",
-      "price": 192.96,
-      "timestamp": "2026-12-20T08:07:55.793Z"
+      "price": 192.52,
+      "timestamp": "2026-12-20T14:26:35.275Z"
     },
     {
       "symbol": "520057",
-      "price": 187.86,
-      "timestamp": "2026-12-20T08:07:55.793Z"
+      "price": 187.54,
+      "timestamp": "2026-12-20T14:26:35.275Z"
     },
     {
       "symbol": "530107",
-      "price": 200.42,
-      "timestamp": "2026-12-20T08:07:55.793Z"
+      "price": 199.81,
+      "timestamp": "2026-12-20T14:26:35.275Z"
     },
     {
       "symbol": "SOXX",
-      "price": 125.26,
-      "timestamp": "2026-12-20T08:07:55.793Z"
+      "price": 124.92,
+      "timestamp": "2026-12-20T14:26:35.275Z"
     },
     {
       "symbol": "SMH",
-      "price": 112.64,
-      "timestamp": "2026-12-20T08:07:55.793Z"
+      "price": 112.62,
+      "timestamp": "2026-12-20T14:26:35.275Z"
     },
     {
       "symbol": "USD",
-      "price": 121.3,
-      "timestamp": "2026-12-20T08:07:55.793Z"
+      "price": 121.14,
+      "timestamp": "2026-12-20T14:26:35.275Z"
     },
     {
       "symbol": "SSG",
-      "price": 111.74,
-      "timestamp": "2026-12-20T08:07:55.793Z"
+      "price": 111.26,
+      "timestamp": "2026-12-20T14:26:35.275Z"
     },
     {
       "symbol": "SOXL",
-      "price": 134.2,
-      "timestamp": "2026-12-20T08:07:55.793Z"
+      "price": 134.03,
+      "timestamp": "2026-12-20T14:26:35.275Z"
     },
     {
       "symbol": "SOXS",
-      "price": 131.48,
-      "timestamp": "2026-12-20T08:07:55.793Z"
+      "price": 131.1,
+      "timestamp": "2026-12-20T14:26:35.275Z"
     },
     {
       "symbol": "TSLL",
-      "price": 145.29,
-      "timestamp": "2026-12-20T08:07:55.793Z"
+      "price": 144.54,
+      "timestamp": "2026-12-20T14:26:35.275Z"
     },
     {
       "symbol": "TSLQ",
-      "price": 165.68,
-      "timestamp": "2026-12-20T08:07:55.793Z"
+      "price": 164.75,
+      "timestamp": "2026-12-20T14:26:35.275Z"
     },
     {
       "symbol": "NVDL",
-      "price": 152.81,
-      "timestamp": "2026-12-20T08:07:55.793Z"
+      "price": 152.38,
+      "timestamp": "2026-12-20T14:26:35.275Z"
     },
     {
       "symbol": "NVDS",
-      "price": 181.12,
-      "timestamp": "2026-12-20T08:07:55.793Z"
+      "price": 180.52,
+      "timestamp": "2026-12-20T14:26:35.275Z"
     }
   ],
   "strategyConfig": {
